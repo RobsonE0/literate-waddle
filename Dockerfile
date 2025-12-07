@@ -29,4 +29,4 @@ RUN pip install -r requirements.txt
 # define the port number the container should expose
 EXPOSE 5000
 
-CMD ["flask", "run", "--host", "0.0.0.0"]
+CMD ["flask", "--app", "app","run", "--host", "0.0.0.0"]
